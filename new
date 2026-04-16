@@ -1,0 +1,23 @@
+I already have a working DevOps setup with Docker, Jenkins, and Kubernetes.
+
+DO NOT modify:
+- Dockerfile
+- deployment.yaml
+- Jenkins pipeline
+- folder structure
+
+Only generate the HTML file content based on the given scenario.
+
+Requirements:
+- Create a simple HTML page
+- Use basic tags (h1, p, ul, li)
+- No CSS frameworks
+- Keep it simple and clean for exam
+- The file name must be: index.html
+- Content should match the scenario exactly
+
+Scenario: <PASTE QUESTION HERE>
+
+Output:
+- Give only index.html code
+- No explanation
